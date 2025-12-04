@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Química das Ligações - Portal Educativo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Química<span>Liga</span></a>
+            
+            <button class="mobile-menu-btn" aria-label="Abrir menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Início</a></li>
+                <li><a href="#ionic" class="nav-link">Iônica</a></li>
+                <li><a href="#covalent" class="nav-link">Covalente</a></li>
+                <li><a href="#metallic" class="nav-link">Metálica</a></li>
+                <li><a href="#comparison" class="nav-link">Comparativo</a></li>
+                <li><a href="#simulators" class="nav-link">Simuladores</a></li>
+                <li><a href="#resources" class="nav-link">Recursos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Banner principal com efeito parallax -->
+    <section id="home" class="hero-section">
+        <div class="parallax-bg">
+            <div class="molecule" id="mol1">H<sub>2</sub>O</div>
+            <div class="molecule" id="mol2">NaCl</div>
+            <div class="molecule" id="mol3">CH<sub>4</sub></div>
+            <div class="electron"></div>
+            <div class="electron"></div>
+            <div class="electron"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1>Química das <span class="highlight">Ligações</span></h1>
+            <p class="subtitle">Explore o mundo invisível que mantém a matéria unida. Aprenda sobre ligações iônicas, covalentes e metálicas de forma interativa e envolvente.</p>
+            <div class="cta-buttons">
+                <a href="#simulators" class="btn btn-primary">Experimente Simuladores</a>
+                <a href="#ionic" class="btn btn-secondary">Comece a Aprender</a>
+            </div>
+        </div>
+        
+        <a href="#cards" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- Seção: Por que estudar ligações químicas? -->
+    <section class="why-study">
+        <div class="container">
+            <h2 class="section-title">Por que estudar ligações químicas?</h2>
+            <p class="section-subtitle">As ligações químicas são fundamentais para entender desde a composição do sal de cozinha até os complexos processos biológicos no nosso corpo.</p>
+            
+            <div class="applications-grid">
+                <div class="application-card">
+                    <div class="app-icon"><i class="fas fa-utensils"></i></div>
+                    <h3>Culinária</h3>
+                    <p>O sabor dos alimentos, a textura e até o processo de cozimento envolvem reações químicas baseadas em ligações.</p>
+                </div>
+                <div class="application-card">
+                    <div class="app-icon"><i class="fas fa-pills"></i></div>
+                    <h3>Medicina</h3>
+                    <p>Medicamentos funcionam interagindo com moléculas do nosso corpo através de ligações químicas específicas.</p>
+                </div>
+                <div class="application-card">
+                    <div class="app-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>Tecnologia</h3>
+                    <p>Baterias, componentes eletrônicos e materiais avançados dependem do controle das ligações químicas.</p>
+                </div>
+                <div class="application-card">
+                    <div class="app-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Meio Ambiente</h3>
+                    <p>Processos de fotossíntese, poluição e tratamento de água envolvem formação e quebra de ligações.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cards para cada tipo de ligação -->
+    <section id="cards" class="bond-cards">
+        <div class="container">
+            <h2 class="section-title">Tipos de Ligações Químicas</h2>
+            <p class="section-subtitle">Conheça os três principais tipos de ligações que mantém os átomos unidos na formação das substâncias.</p>
+            
+            <div class="cards-container">
+                <a href="#ionic" class="bond-card ionic">
+                    <div class="bond-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Ligação Iônica</h3>
+                    <p>Transferência de elétrons entre metais e não-metais. Forma compostos com altos pontos de fusão e ebulição.</p>
+                    <div class="bond-examples">
+                        <span class="example">NaCl</span>
+                        <span class="example">CaO</span>
+                        <span class="example">KBr</span>
+                    </div>
+                </a>
+                
+                <a href="#covalent" class="bond-card covalent">
+                    <div class="bond-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3>Ligação Covalente</h3>
+                    <p>Compartilhamento de pares de elétrons entre não-metais. Forma moléculas com estruturas definidas.</p>
+                    <div class="bond-examples">
+                        <span class="example">H<sub>2</sub>O</span>
+                        <span class="example">CO<sub>2</sub></span>
+                        <span class="example">CH<sub>4</sub></span>
+                    </div>
+                </a>
+                
+                <a href="#metallic" class="bond-card metallic">
+                    <div class="bond-icon">
+                        <i class="fas fa-atom"></i>
+                    </div>
+                    <h3>Ligação Metálica</h3>
+                    <p>"Mar de elétrons" entre átomos de metal. Concede propriedades como condução e maleabilidade.</p>
+                    <div class="bond-examples">
+                        <span class="example">Cu</span>
+                        <span class="example">Fe</span>
+                        <span class="example">Al</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Ligações Iônicas -->
+    <section id="ionic" class="bond-section ionic-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ligações Iônicas</h2>
+                <p class="section-subtitle">Uma ligação iônica é como um "presente" entre íons com cargas opostas, onde um átomo doa elétrons para outro.</p>
+            </div>
+            
+            <div class="bond-content">
+                <div class="bond-explanation">
+                    <h3><i class="fas fa-gift"></i> Definição e Analogia</h3>
+                    <p>A ligação iônica ocorre quando um átomo de metal doa um ou mais elétrons para um átomo de não-metal. O metal se torna um cátion (íon positivo) e o não-metal se torna um ânion (íon negativo). A atração eletrostática entre esses íons opostos forma a ligação iônica.</p>
+                    
+                    <h3><i class="fas fa-list-check"></i> Características Principais</h3>
+                    <ul class="characteristics">
+                        <li><i class="fas fa-check-circle"></i> Ocorre entre metais e não-metais</li>
+                        <li><i class="fas fa-check-circle"></i> Envolve transferência de elétrons</li>
+                        <li><i class="fas fa-check-circle"></i> Forma sólidos cristalinos à temperatura ambiente</li>
+                        <li><i class="fas fa-check-circle"></i> Alta temperatura de fusão e ebulição</li>
+                        <li><i class="fas fa-check-circle"></i> Solúveis em água e outros solventes polares</li>
+                        <li><i class="fas fa-check-circle"></i> Conduzem eletricidade quando dissolvidos ou fundidos</li>
+                    </ul>
+                </div>
+                
+                <div class="bond-visualization">
+                    <div class="visualization-container">
+                        <h3>Formação do NaCl (Cloreto de Sódio)</h3>
+                        <div class="ionic-model">
+                            <div class="atom na-atom">
+                                <span class="atom-symbol">Na</span>
+                                <span class="atom-name">Sódio</span>
+                                <div class="electron lost"></div>
+                            </div>
+                            <div class="reaction-arrow">
+                                <i class="fas fa-long-arrow-alt-right"></i>
+                                <span class="electron-transfer">e⁻ transferido</span>
+                            </div>
+                            <div class="atom cl-atom">
+                                <span class="atom-symbol">Cl</span>
+                                <span class="atom-name">Cloro</span>
+                                <div class="electron gained"></div>
+                            </div>
+                            <div class="reaction-arrow">
+                                <i class="fas fa-long-arrow-alt-right"></i>
+                                <span>Atração</span>
+                            </div>
+                            <div class="ionic-compound">
+                                <div class="na-ion">Na⁺</div>
+                                <div class="bond">+</div>
+                                <div class="cl-ion">Cl⁻</div>
+                                <div class="bond">→</div>
+                                <div class="nacl">NaCl</div>
+                            </div>
+                        </div>
+                        <p class="visualization-caption">O sódio (Na) doa um elétron para o cloro (Cl), formando os íons Na⁺ e Cl⁻ que se atraem.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="examples-section">
+                <h3><i class="fas fa-flask"></i> Exemplos Comuns</h3>
+                <div class="examples-grid">
+                    <div class="example-item">
+                        <div class="example-icon"><i class="fas fa-mortar-pestle"></i></div>
+                        <h4>NaCl - Sal de Cozinha</h4>
+                        <p>O cloreto de sódio é o exemplo mais comum de composto iônico. É essencial para a função nervosa e muscular.</p>
+                    </div>
+                    <div class="example-item">
+                        <div class="example-icon"><i class="fas fa-tooth"></i></div>
+                        <h4>Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH - Hidroxiapatita</h4>
+                        <p>Principal componente do esmalte dos dentes, formado por íons de cálcio e fosfato.</p>
+                    </div>
+                    <div class="example-item">
+                        <div class="example-icon"><i class="fas fa-pills"></i></div>
+                        <h4>CaCO<sub>3</sub> - Carbonato de Cálcio</h4>
+                        <p>Presente em antiácidos, suplementos de cálcio e na composição de conchas e esqueletos.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="quiz-section">
+                <h3><i class="fas fa-question-circle"></i> Quiz Rápido: Qual composto é iônico?</h3>
+                <div class="quiz-container">
+                    <div class="quiz-question">
+                        <p>Qual dos seguintes compostos é formado por ligação iônica?</p>
+                    </div>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-correct="false">H<sub>2</sub>O</button>
+                        <button class="quiz-option" data-correct="true">MgO</button>
+                        <button class="quiz-option" data-correct="false">CH<sub>4</sub></button>
+                        <button class="quiz-option" data-correct="true">CaCl<sub>2</sub></button>
+                    </div>
+                    <div class="quiz-feedback"></div>
+                    <button class="btn btn-small quiz-check">Verificar Respostas</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Ligações Covalentes -->
+    <section id="covalent" class="bond-section covalent-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ligações Covalentes</h2>
+                <p class="section-subtitle">Compartilhamento de pares de elétrons entre átomos para alcançar a estabilidade eletrônica.</p>
+            </div>
+            
+            <div class="bond-content">
+                <div class="bond-explanation">
+                    <h3><i class="fas fa-share-alt"></i> Definição</h3>
+                    <p>Na ligação covalente, átomos compartilham um ou mais pares de elétrons para preencher suas camadas de valência. Diferente da ligação iônica, não há transferência de elétrons, mas sim um compartilhamento.</p>
+                    
+                    <h3><i class="fas fa-code-branch"></i> Subdivisões</h3>
+                    <div class="subtypes">
+                        <div class="subtype">
+                            <h4>Covalente Polar</h4>
+                            <p>Compartilhamento desigual de elétrons devido a diferenças de eletronegatividade (ex: H<sub>2</sub>O).</p>
+                        </div>
+                        <div class="subtype">
+                            <h4>Covalente Apolar</h4>
+                            <p>Compartilhamento igual de elétrons entre átomos do mesmo elemento (ex: H<sub>2</sub>, O<sub>2</sub>).</p>
+                        </div>
+                    </div>
+                    
+                    <h3><i class="fas fa-project-diagram"></i> Teorias de Ligação</h3>
+                    <ul class="characteristics">
+                        <li><i class="fas fa-atom"></i> <strong>Teoria de Lewis:</strong> Representação de elétrons de valência como pontos ao redor do símbolo atômico.</li>
+                        <li><i class="fas fa-shapes"></i> <strong>Teoria VSEPR:</strong> Prevê a geometria molecular baseada na repulsão entre pares de elétrons.</li>
+                        <li><i class="fas fa-dna"></i> <strong>Hibridização:</strong> Mistura de orbitais atômicos para formar orbitais híbridos equivalentes.</li>
+                    </ul>
+                </div>
+                
+                <div class="bond-visualization">
+                    <div class="visualization-container">
+                        <h3>Moléculas Exemplos</h3>
+                        <div class="molecules-showcase">
+                            <div class="molecule-display">
+                                <div class="molecule-name">Água (H₂O)</div>
+                                <div class="molecule-structure">
+                                    <div class="atom-center">O</div>
+                                    <div class="bond-line h-bond" id="bond1"></div>
+                                    <div class="atom-h" id="h1">H</div>
+                                    <div class="bond-line h-bond" id="bond2"></div>
+                                    <div class="atom-h" id="h2">H</div>
+                                </div>
+                                <p class="molecule-desc">Geometria angular (104,5°), ligações polares.</p>
+                            </div>
+                            
+                            <div class="molecule-display">
+                                <div class="molecule-name">Metano (CH₄)</div>
+                                <div class="molecule-structure tetrahedral">
+                                    <div class="atom-center">C</div>
+                                    <div class="bond-line ch-bond" id="ch1"></div>
+                                    <div class="atom-h" id="ch1-h">H</div>
+                                    <div class="bond-line ch-bond" id="ch2"></div>
+                                    <div class="atom-h" id="ch2-h">H</div>
+                                    <div class="bond-line ch-bond" id="ch3"></div>
+                                    <div class="atom-h" id="ch3-h">H</div>
+                                    <div class="bond-line ch-bond" id="ch4"></div>
+                                    <div class="atom-h" id="ch4-h">H</div>
+                                </div>
+                                <p class="molecule-desc">Geometria tetraédrica (109,5°), ligações apolares.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Simulador de moléculas (simplificado) -->
+            <div class="simulator-section">
+                <h3><i class="fas fa-mouse-pointer"></i> Construtor de Moléculas (Simulação)</h3>
+                <p>Arraste os átomos para perto para ver que tipo de ligação se forma.</p>
+                
+                <div class="simulator-container">
+                    <div class="simulator-controls">
+                        <div class="atom-palette">
+                            <div class="palette-title">Átomos Disponíveis</div>
+                            <div class="atom-option" data-atom="H">H <span>Hidrogênio</span></div>
+                            <div class="atom-option" data-atom="C">C <span>Carbono</span></div>
+                            <div class="atom-option" data-atom="O">O <span>Oxigênio</span></div>
+                            <div class="atom-option" data-atom="N">N <span>Nitrogênio</span></div>
+                            <div class="atom-option" data-atom="Cl">Cl <span>Cloro</span></div>
+                        </div>
+                        
+                        <div class="simulator-instructions">
+                            <h4>Instruções:</h4>
+                            <ol>
+                                <li>Selecione um átomo da paleta</li>
+                                <li>Arraste-o para a área de construção</li>
+                                <li>Aproxime dois átomos para formar ligações</li>
+                                <li>Veja o tipo de ligação formada</li>
+                            </ol>
+                        </div>
+                    </div>
+                    
+                    <div class="simulator-workspace">
+                        <div class="workspace-title">Área de Construção</div>
+                        <div class="workspace-area" id="molecule-workspace">
+                            <div class="workspace-message">
+                                <i class="fas fa-arrow-left"></i>
+                                <p>Arraste átomos da paleta para aqui</p>
+                            </div>
+                        </div>
+                        <div class="bonding-info">
+                            <p>Tipo de ligação: <span id="bond-type">Nenhuma ligação formada</span></p>
+                            <p>Diferença de eletronegatividade: <span id="en-diff">-</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Ligações Metálicas -->
+    <section id="metallic" class="bond-section metallic-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ligações Metálicas</h2>
+                <p class="section-subtitle">Um "mar de elétrons" deslocalizados que mantém os cátions metálicos unidos em uma estrutura organizada.</p>
+            </div>
+            
+            <div class="bond-content">
+                <div class="bond-explanation">
+                    <h3><i class="fas fa-water"></i> Modelo do "Mar de Elétrons"</h3>
+                    <p>Nos metais, os átomos liberam seus elétrons de valência, que se movem livremente pela estrutura. Esses elétrons deslocalizados formam uma "nuvem" ou "mar" que mantém os íons metálicos positivos unidos.</p>
+                    
+                    <h3><i class="fas fa-bolt"></i> Propriedades dos Metais</h3>
+                    <div class="properties-grid">
+                        <div class="property">
+                            <div class="property-icon"><i class="fas fa-sun"></i></div>
+                            <h4>Brilho Metálico</h4>
+                            <p>Os elétrons livres refletem a luz incidente, dando o brilho característico.</p>
+                        </div>
+                        <div class="property">
+                            <div class="property-icon"><i class="fas fa-bolt"></i></div>
+                            <h4>Condutividade</h4>
+                            <p>Elétrons livres transportam carga elétrica e calor facilmente.</p>
+                        </div>
+                        <div class="property">
+                            <div class="property-icon"><i class="fas fa-hammer"></i></div>
+                            <h4>Maleabilidade</h4>
+                            <p>Os cátions podem deslizar uns sobre os outros sem quebrar a estrutura.</p>
+                        </div>
+                        <div class="property">
+                            <div class="property-icon"><i class="fas fa-expand-alt"></i></div>
+                            <h4>Ductilidade</h4>
+                            <p>Podem ser esticados em fios finos devido à mobilidade dos cátions.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bond-visualization">
+                    <div class="visualization-container">
+                        <h3>Estruturas Cristalinas Metálicas</h3>
+                        <div class="crystal-structures">
+                            <div class="crystal-structure">
+                                <div class="crystal-title">Cúbica de Face Centrada (CFC)</div>
+                                <div class="crystal-model fcc">
+                                    <div class="cube">
+                                        <div class="face-center"></div>
+                                        <div class="face-center"></div>
+                                        <div class="face-center"></div>
+                                        <div class="face-center"></div>
+                                        <div class="face-center"></div>
+                                        <div class="face-center"></div>
+                                        <div class="corner"></div>
+                                        <div class="corner"></div>
+                                        <div class="corner"></div>
+                                        <div class="corner"></div>
+                                        <div class="corner"></div>
+                                        <div class="corner"></div>
+                                        <div class="corner"></div>
+                                        <div class="corner"></div>
+                                    </div>
+                                </div>
+                                <p class="crystal-examples">Ex: Cobre, Alumínio, Prata, Ouro</p>
+                            </div>
+                            
+                            <div class="crystal-structure">
+                                <div class="crystal-title">Cúbica de Corpo Centrado (CCC)</div>
+                                <div class="crystal-model bcc">
+                                    <div class="cube">
+                                        <div class="body-center"></div>
+                                        <div class="corner"></div>
+                                        <div class="corner"></div>
+                                        <div class="corner"></div>
+                                        <div class="corner"></div>
+                                        <div class="corner"></div>
+                                        <div class="corner"></div>
+                                        <div class="corner"></div>
+                                        <div class="corner"></div>
+                                    </div>
+                                </div>
+                                <p class="crystal-examples">Ex: Ferro (α), Cromo, Tungstênio</p>
+                            </div>
+                        </div>
+                        <p class="visualization-caption">Clique nas esferas para ver detalhes sobre cada estrutura cristalina.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="infographic-section">
+                <h3><i class="fas fa-chart-pie"></i> Infográfico Interativo: Ligas Metálicas vs. Metais Puros</h3>
+                <div class="infographic">
+                    <div class="infographic-item">
+                        <div class="info-title">Metais Puros</div>
+                        <ul>
+                            <li>Composição de um único elemento</li>
+                            <li>Propriedades específicas do elemento</li>
+                            <li>Ex: Ouro 24K, Cobre puro</li>
+                        </ul>
+                    </div>
+                    <div class="infographic-arrow">
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="infographic-item">
+                        <div class="info-title">Ligas Metálicas</div>
+                        <ul>
+                            <li>Mistura de dois ou mais metais (ou metal + não-metal)</li>
+                            <li>Propriedades melhoradas para aplicações específicas</li>
+                            <li>Ex: Aço (Fe + C), Bronze (Cu + Sn)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="alloy-examples">
+                    <div class="example">
+                        <h4>Aço Inoxidável</h4>
+                        <p>Ferro + Cromo + Níquel. Resistente à corrosão, usado em utensílios domésticos e equipamentos médicos.</p>
+                    </div>
+                    <div class="example">
+                        <h4>Bronze</h4>
+                        <p>Cobre + Estanho. Mais duro que o cobre puro, usado em estátuas, instrumentos musicais e moedas.</p>
+                    </div>
+                    <div class="example">
+                        <h4>Amálgama</h4>
+                        <p>Mercúrio + outros metais. Usado em obturações dentárias por ser maleável e durável.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Tabela Comparativa -->
+    <section id="comparison" class="comparison-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Comparativo entre Ligações Químicas</h2>
+                <p class="section-subtitle">Entenda as diferenças e semelhanças entre os três tipos principais de ligações químicas.</p>
+            </div>
+            
+            <div class="comparison-container">
+                <div class="comparison-table-container">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Característica</th>
+                                <th>Ligação Iônica</th>
+                                <th>Ligação Covalente</th>
+                                <th>Ligação Metálica</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Espécies envolvidas</td>
+                                <td>Metais + Não-metais</td>
+                                <td>Não-metais</td>
+                                <td>Metais</td>
+                            </tr>
+                            <tr>
+                                <td>Mecanismo de ligação</td>
+                                <td>Transferência de elétrons</td>
+                                <td>Compartilhamento de elétrons</td>
+                                <td>"Mar de elétrons" deslocalizados</td>
+                            </tr>
+                            <tr>
+                                <td>Estado físico (25°C)</td>
+                                <td>Sólidos cristalinos</td>
+                                <td>Gasosos, líquidos ou sólidos</td>
+                                <td>Sólidos (exceto Hg)</td>
+                            </tr>
+                            <tr>
+                                <td>Ponto de fusão</td>
+                                <td>Alto (>300°C)</td>
+                                <td>Variável (baixo a muito alto)</td>
+                                <td>Moderado a alto</td>
+                            </tr>
+                            <tr>
+                                <td>Solubilidade em água</td>
+                                <td>Alta (compostos iônicos)</td>
+                                <td>Variável (polar sim, apolar não)</td>
+                                <td>Insolúveis</td>
+                            </tr>
+                            <tr>
+                                <td>Condutividade elétrica</td>
+                                <td>Em solução ou fundidos</td>
+                                <td>Baixa (exceto grafite)</td>
+                                <td>Alta</td>
+                            </tr>
+                            <tr>
+                                <td>Exemplos</td>
+                                <td>NaCl, CaO, KBr</td>
+                                <td>H<sub>2</sub>O, CO<sub>2</sub>, CH<sub>4</sub></td>
+                                <td>Fe, Cu, Al, Ag</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="flowchart-section">
+                    <h3><i class="fas fa-project-diagram"></i> Fluxograma: Qual tipo de ligação?</h3>
+                    <div class="flowchart">
+                        <div class="flowchart-step start">
+                            <p>Os elementos envolvidos são...</p>
+                        </div>
+                        <div class="flowchart-arrow">
+                            <i class="fas fa-arrow-down"></i>
+                        </div>
+                        <div class="flowchart-options">
+                            <div class="flowchart-option" data-type="metallic">
+                                <p>Apenas metais?</p>
+                                <div class="result">Ligação Metálica</div>
+                            </div>
+                            <div class="flowchart-option" data-type="ionic">
+                                <p>Metal + Não-metal?</p>
+                                <div class="result">Ligação Iônica</div>
+                            </div>
+                            <div class="flowchart-option" data-type="covalent">
+                                <p>Apenas não-metais?</p>
+                                <div class="result">Ligação Covalente</div>
+                            </div>
+                        </div>
+                        <div class="flowchart-arrow">
+                            <i class="fas fa-arrow-down"></i>
+                        </div>
+                        <div class="flowchart-examples">
+                            <p>Exemplos:</p>
+                            <div class="example-badges">
+                                <span class="badge metallic">Fe (Ferro)</span>
+                                <span class="badge ionic">NaCl (Sal)</span>
+                                <span class="badge covalent">H₂O (Água)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Simuladores e Calculadoras -->
+    <section id="simulators" class="simulators-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Simuladores e Ferramentas Interativas</h2>
+                <p class="section-subtitle">Explore as ligações químicas através de simulações práticas e calculadoras.</p>
+            </div>
+            
+            <div class="simulators-grid">
+                <div class="simulator-card">
+                    <div class="simulator-icon"><i class="fas fa-calculator"></i></div>
+                    <h3>Calculadora de Eletronegatividade</h3>
+                    <p>Calcule a diferença de eletronegatividade entre dois elementos e determine o tipo de ligação.</p>
+                    
+                    <div class="calculator">
+                        <div class="calculator-inputs">
+                            <div class="input-group">
+                                <label for="element1">Elemento 1:</label>
+                                <select id="element1">
+                                    <option value="H">Hidrogênio (H) - 2.20</option>
+                                    <option value="Na">Sódio (Na) - 0.93</option>
+                                    <option value="Cl">Cloro (Cl) - 3.16</option>
+                                    <option value="C">Carbono (C) - 2.55</option>
+                                    <option value="O">Oxigênio (O) - 3.44</option>
+                                    <option value="N">Nitrogênio (N) - 3.04</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label for="element2">Elemento 2:</label>
+                                <select id="element2">
+                                    <option value="Cl">Cloro (Cl) - 3.16</option>
+                                    <option value="H">Hidrogênio (H) - 2.20</option>
+                                    <option value="Na">Sódio (Na) - 0.93</option>
+                                    <option value="C">Carbono (C) - 2.55</option>
+                                    <option value="O">Oxigênio (O) - 3.44</option>
+                                    <option value="N">Nitrogênio (N) - 3.04</option>
+                                </select>
+                            </div>
+                            <button class="btn btn-small" id="calculate-en">Calcular</button>
+                        </div>
+                        
+                        <div class="calculator-result" id="en-result">
+                            <p>Selecione dois elementos e clique em "Calcular"</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="simulator-card">
+                    <div class="simulator-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Cristal Interativo</h3>
+                    <p>Explore estruturas cristalinas com zoom interativo. Clique nos íons/átomos para ver detalhes.</p>
+                    
+                    <div class="crystal-selector">
+                        <div class="crystal-option active" data-crystal="nacl">
+                            <div class="crystal-preview nacl-preview"></div>
+                            <p>NaCl (Sal-gema)</p>
+                        </div>
+                        <div class="crystal-option" data-crystal="diamond">
+                            <div class="crystal-preview diamond-preview"></div>
+                            <p>Diamante (C)</p>
+                        </div>
+                        <div class="crystal-option" data-crystal="copper">
+                            <div class="crystal-preview copper-preview"></div>
+                            <p>Cobre (Cu)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="crystal-viewer">
+                        <div class="crystal-display" id="crystal-display">
+                            <div class="crystal-structure nacl-structure">
+                                <div class="ion na-ion"></div>
+                                <div class="ion cl-ion"></div>
+                                <div class="ion na-ion"></div>
+                                <div class="ion cl-ion"></div>
+                                <div class
